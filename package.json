@@ -9,7 +9,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "amqplib": "^0.6.0",
+    "amqplib": "^0.10.9",
     "mysql": "^2.18.1",
     "nodejs-websocket": "^1.7.2"
   }
